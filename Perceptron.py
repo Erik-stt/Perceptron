@@ -1,8 +1,8 @@
 class Perceptron(object):
     """
-    Labels kan vara POS-taggar. My_features: funktioner hörande till varje "vikt (parameter)", θ.
-    Först ställs vikterna in. Sedan, i predict, för varje x, görs summationen där varje y testas och det y
-    väljs som ger maxvärdet.
+    'labels' might be POS-tags. my_features are functions [f1, f2, ... ,fN] belonging together with every 'weight', 
+    θ1, θ2, ... , θN. Firstly, the weights are decided through iteration. Then, in the predict method, 
+    the summation is done for every y (y being a tag) and that y is chosen which maximized the sum.
     """ 
      
     def __init__(self, labels, my_features):
